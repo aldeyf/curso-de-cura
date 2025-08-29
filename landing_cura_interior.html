@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curso de Cura Interior e Restauração</title>
+  <meta name="description" content="Cure feridas do passado, encontre paz e viva seu propósito em Deus com um método bíblico, seguro e profundo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Curso de Cura Interior e Restauração">
+  <meta property="og:description" content="Um caminho de cura emocional e espiritual para viver com leveza, paz e propósito em Deus.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="<!-- cole aqui a URL de uma imagem de capa (1200x630) -->">
+  <meta name="theme-color" content="#0A0F1C">
+  <style>
+    :root{
+      --bg:#0A0F1C;
+      --bg-soft:#0F1630;
+      --card:#131b3a;
+      --text:#EAF0FF;
+      --muted:#B7C2FF;
+      --brand:#7EA1FF;
+      --brand-2:#A1E6D1;
+      --accent:#FFE27A;
+      --danger:#FF8A8A;
+      --ok:#9AE6B4;
+      --shadow: 0 10px 30px rgba(0,0,0,.3);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5}
+    a{color:var(--brand);text-decoration:none}
+    img{max-width:100%;height:auto}
+    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    .btn{display:inline-block;background:linear-gradient(135deg,var(--brand),#5675ff);color:#fff;padding:16px 22px;border-radius:12px;font-weight:700;box-shadow:var(--shadow);transition:.2s;letter-spacing:.3px}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+    .btn-outline{border:2px solid var(--muted);color:var(--text);padding:14px 20px;border-radius:12px;font-weight:700}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#0e1533;border:1px solid #2a3572;color:var(--muted);padding:8px 12px;border-radius:999px;font-size:13px}
+    .hero{padding:72px 0 48px;background:radial-gradient(1200px 500px at 50% -150px, #1a2454 10%, transparent 60%), linear-gradient(180deg, #0B1024 0%, #0a0f1c 100%)}
+    .hero h1{font-family:"Playfair Display",serif;font-weight:800;font-size:40px;line-height:1.15;margin:16px 0 10px}
+    .hero p.lead{font-size:18px;color:var(--muted);max-width:780px}
+    .hero .cta{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+    .trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:#97a4ff;font-size:14px}
+    .grid{display:grid;gap:22px}
+    @media(min-width:900px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:linear-gradient(180deg,#0f1630, #0c1230);border:1px solid #1f2b66;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    h2.section-title{font-family:"Playfair Display",serif;font-size:30px;margin:0 0 10px}
+    .section-sub{color:var(--muted);margin:0 0 24px}
+    section{padding:56px 0}
+    .highlight{color:var(--accent)}
+    .list{display:grid;gap:10px;margin:14px 0 0;padding:0}
+    .list li{list-style:none;display:flex;gap:12px;align-items:flex-start}
+    .list li span.icon{width:22px;height:22px;border-radius:6px;background:#1d275c;display:inline-grid;place-items:center;font-weight:800;color:var(--ok)}
+    .pill{display:inline-block;background:#16204a;color:var(--muted);border:1px solid #2a3572;padding:6px 10px;border-radius:999px;font-size:12px;margin-right:6px}
+    .benefit{display:flex;gap:14px}
+    .benefit .emoji{font-size:24px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);margin-top:8px}
+    .pricing{background:linear-gradient(180deg,#0a0f1c,#0b132f);border:1px solid #1d2a63;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+    .price{font-size:36px;font-weight:800;margin:10px 0}
+    .old-price{color:#a1a9ff;text-decoration:line-through;margin-right:8px;font-weight:600}
+    .faq-item{background:#0f1630;border:1px solid #26316e;border-radius:12px;margin-bottom:12px}
+    .faq-q{width:100%;text-align:left;background:transparent;color:var(--text);padding:16px 18px;border:none;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+    .faq-a{padding:0 18px 18px;color:var(--muted);display:none}
+    .video{position:relative;aspect-ratio:16/9;border:1px solid #24316f;border-radius:14px;overflow:hidden;background:#0e1533}
+    .footer{padding:32px 0;color:#98a5ff;font-size:14px;border-top:1px solid #1e2a62;background:#0a0f1c}
+    .kpi{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+    .kpi .item{background:#0f1630;border:1px solid #24316f;border-radius:12px;padding:10px 14px}
+    .whatsapp{background:linear-gradient(135deg,#23D366,#128C7E)}
+    /* Acessibilidade e foco */
+    .btn:focus,.faq-q:focus{outline:3px solid var(--accent);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <!-- Header / Hero -->
+  <header class="hero" role="banner">
+    <div class="container">
+      <div class="badge" aria-label="Jornada de transformação real">
+        <span>✨ Jornada de Transformação Real</span>
+      </div>
+      <h1>Cure as feridas do passado e viva com <span class="highlight">paz, propósito</span> e uma conexão profunda com Deus.</h1>
+      <p class="lead">Um método bíblico, seguro e profundo para restaurar emoções, renovar a mente e caminhar no propósito de Deus — sem atalhos superficiais.</p>
+      <div class="cta">
+        <a href="#inscricao" class="btn" aria-label="Quero minha restauração">Quero minha restauração</a>
+        <a href="#video" class="btn btn-outline" aria-label="Assistir vídeo de apresentação">Assistir ao vídeo</a>
+      </div>
+      <div class="trust">
+        <span class="pill">Baseado na Palavra</span>
+        <span class="pill">Aplicação prática</span>
+        <span class="pill">Acesso por 1 ano</span>
+        <span class="pill">Suporte para dúvidas</span>
+      </div>
+      <div class="kpi" aria-label="Indicadores">
+        <div class="item">⏱️ 30–60 min/semana</div>
+        <div class="item">📘 Apostila em PDF</div>
+        <div class="item">🤝 Grupo de suporte</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dor / Identificação -->
+  <section id="dor" aria-labelledby="sec-dor">
+    <div class="container grid grid-3">
+      <div class="card">
+        <h2 class="section-title" id="sec-dor">Você já tentou de tudo…</h2>
+        <p class="section-sub">Mas o vazio ainda persiste? As feridas parecem não cicatrizar?</p>
+        <ul class="list">
+          <li><span class="icon">✓</span> Sente um peso constante, angústia ou culpa que te puxa para o passado.</li>
+          <li><span class="icon">✓</span> Evita a dor ou busca “atalhos” que aliviam, mas não curam.</li>
+          <li><span class="icon">✓</span> Acredita que não é digno(a) de cura ou que já “deveria” estar bem.</li>
+          <li><span class="icon">✓</span> Deseja intimidade com Deus, mas algo parece te bloquear.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">O que te prende</h3>
+        <div class="feature"><div class="dot"></div><div>Feridas emocionais e espirituais não tratadas.</div></div>
+        <div class="feature"><div class="dot"></div><div>Distrações e comparações que roubam seu foco.</div></div>
+        <div class="feature"><div class="dot"></div><div>Falta de direção clara para o processo de restauração.</div></div>
+        <div class="feature"><div class="dot"></div><div>Acomodação espiritual: viver no piloto automático.</div></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">A boa notícia</h3>
+        <p>Existe um caminho seguro e profundo para tratar a raiz da dor, fortalecer sua fé e restaurar sua identidade — com passos práticos e base bíblica.</p>
+        <a href="#inscricao" class="btn">Quero começar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre o Curso / Proposta -->
+  <section id="curso" aria-labelledby="sec-curso">
+    <div class="container">
+      <h2 class="section-title" id="sec-curso">Curso de Cura Interior e Restauração</h2>
+      <p class="section-sub">Um processo guiado para levar você do reconhecimento da ferida à cura interior — com exercícios, oração e renovação da mente pela Palavra.</p>
+
+      <div class="grid grid-3">
+        <div class="card benefit">
+          <div class="emoji">🕊️</div>
+          <div>
+            <h3 style="margin:0 0 4px">Restauração emocional e espiritual</h3>
+            <p style="margin:0;color:var(--muted)">Libertação de mágoas, culpas, rejeição e traumas.</p>
+          </div>
+        </div>
+        <div class="card benefit">
+          <div class="emoji">🙏</div>
+          <div>
+            <h3 style="margin:0 0 4px">Conexão profunda com Deus</h3>
+            <p style="margin:0;color:var(--muted)">Fortalecimento da fé e intimidade com o Pai.</p>
+          </div>
+        </div>
+        <div class="card benefit">
+          <div class="emoji">🧭</div>
+          <div>
+            <h3 style="margin:0 0 4px">Clareza de propósito</h3>
+            <p style="margin:0;color:var(--muted)">Caminho prático para viver sua identidade em Cristo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section id="como-funciona" aria-labelledby="sec-como">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2 class="section-title" id="sec-como">Como funciona na prática</h2>
+        <ul class="list">
+          <li><span class="icon">✓</span> <strong>Aulas gravadas</strong> para assistir no seu ritmo.</li>
+          <li><span class="icon">✓</span> <strong>Apostila PDF</strong> com reflexões e exercícios.</li>
+          <li><span class="icon">✓</span> <strong>Acesso por 1 ano</strong> para revisar e aprofundar.</li>
+          <li><span class="icon">✓</span> <strong>Suporte para dúvidas</strong> durante a jornada.</li>
+          <li><span class="icon">✓</span> <strong>Grupo exclusivo</strong> de encorajamento e oração.</li>
+          <li><span class="icon">🎁</span> <strong>Bônus:</strong> 2 aulas extras de aprofundamento.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Metodologia</h3>
+        <p>Combinação de <strong>oração guiada</strong>, <strong>estudo bíblico</strong>, <strong>reflexões dirigidas</strong> e <strong>práticas de restauração emocional</strong>, em etapas que levam do reconhecimento da ferida à cura interior.</p>
+        <div class="kpi">
+          <div class="item">🔁 Processo passo a passo</div>
+          <div class="item">📖 Fundamento bíblico</div>
+          <div class="item">🧩 Aplicação prática</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vídeo (VSL) -->
+  <section id="video" aria-labelledby="sec-video">
+    <div class="container">
+      <h2 class="section-title" id="sec-video">Assista: como será sua transformação</h2>
+      <p class="section-sub">A mensagem que vai te conduzir da dor à restauração.</p>
+      <div class="video" role="region" aria-label="Vídeo de apresentação">
+        <!-- Cole abaixo o link do seu vídeo (YouTube, Vimeo etc.) -->
+        <iframe title="Vídeo de vendas - Curso de Cura Interior e Restauração" width="100%" height="100%" src="<!-- https://www.youtube.com/embed/SEU_VIDEO_ID -->" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimento / História -->
+  <section id="historia">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2 class="section-title">Uma história real de restauração</h2>
+        <p class="section-sub">“Eu tentava preencher o vazio com trabalho e distrações, mas nada resolvia. Quando entreguei minhas feridas a Deus, encontrei descanso e propósito. Minhas cicatrizes viraram testemunho — e é isso que este curso vai conduzir você a viver.”</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Antes x Depois</h3>
+        <ul class="list">
+          <li><span class="icon">→</span> <strong>Antes:</strong> insegurança, confusão e correria sem paz.</li>
+          <li><span class="icon">→</span> <strong>Depois:</strong> identidade restaurada, clareza de direção e paz interior.</li>
+          <li><span class="icon">→</span> A grande troca: <em>medo → fé</em>, <em>dúvida → certeza</em>, <em>confusão → clareza</em>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="sec-faq">
+    <div class="container">
+      <h2 class="section-title" id="sec-faq">Perguntas frequentes</h2>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Em quanto tempo vejo resultados? <span>+</span></button>
+        <div class="faq-a">Em poucas semanas é comum sentir mais leveza, clareza espiritual e mudanças práticas — especialmente com 30–60min semanais de dedicação.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Preciso ter experiência anterior? <span>+</span></button>
+        <div class="faq-a">Não. O curso foi desenhado do zero, com passos simples, oração guiada e aplicações práticas da Palavra.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como funciona o suporte? <span>+</span></button>
+        <div class="faq-a">Você poderá enviar dúvidas ao longo da jornada e também contará com um grupo fechado para encorajamento e oração.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Por quanto tempo terei acesso? <span>+</span></button>
+        <div class="faq-a">Você terá acesso por 12 meses às aulas gravadas e à apostila para revisitar sempre que precisar.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oferta / Preço / CTA -->
+  <section id="inscricao" aria-labelledby="sec-inscricao">
+    <div class="container grid grid-2">
+      <div class="pricing">
+        <h2 class="section-title" id="sec-inscricao">Entre agora na jornada</h2>
+        <p class="section-sub">Não é sobre atalhos, é sobre cura verdadeira e vida com propósito.</p>
+        <div>
+          <!-- Defina seu preço e condições abaixo -->
+          <div class="price">
+            <span class="old-price">R$ 997</span> R$ 597
+          </div>
+          <p style="color:var(--muted);margin-top:-6px">ou em até 12x no cartão</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px">
+          <a href="<!-- COLE AQUI O LINK DO CHECKOUT -->" class="btn" aria-label="Garantir minha vaga agora">Garantir minha vaga</a>
+          <a href="<!-- COLE AQUI O LINK DO WHATSAPP -->" class="btn whatsapp" aria-label="Falar no WhatsApp">Falar no WhatsApp</a>
+        </div>
+        <p style="font-size:13px;color:#9fb0ff;margin-top:12px">Pagamento 100% seguro · Acesso imediato por e-mail</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Você recebe</h3>
+        <ul class="list">
+          <li><span class="icon">✓</span> Acesso ao curso completo por 1 ano</li>
+          <li><span class="icon">✓</span> Apostila em PDF com exercícios</li>
+          <li><span class="icon">✓</span> Suporte para dúvidas</li>
+          <li><span class="icon">✓</span> Grupo exclusivo de encorajamento</li>
+          <li><span class="icon">🎁</span> 2 aulas bônus de aprofundamento</li>
+          <li><span class="icon">🛡️</span> Garantia de 7 dias — se não for para você, devolvemos 100%</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre o Mentor -->
+  <section id="mentor" aria-labelledby="sec-mentor">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2 class="section-title" id="sec-mentor">Quem guia sua jornada</h2>
+        <p class="section-sub">Mentoria baseada em cicatrizes que já foram feridas. Ensino com compaixão, paciência e verdade.</p>
+        <ul class="list">
+          <li><span class="icon">✓</span> Escuta profunda e discernimento da raiz.</li>
+          <li><span class="icon">✓</span> Aplicação prática da Palavra à vida real.</li>
+          <li><span class="icon">✓</span> Chamado para conduzir pessoas à restauração e propósito.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Mensagem</h3>
+        <p>“A entrega a Deus e a fé verdadeira transformam dor em restauração. Você não está sozinho(a). Há um caminho seguro para viver em liberdade e propósito.”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer" role="contentinfo">
+    <div class="container" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center">
+      <div>© <span id="year"></span> Curso de Cura Interior e Restauração</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="#faq">FAQ</a>
+        <a href="<!-- LINK POLÍTICA PRIVACIDADE -->">Privacidade</a>
+        <a href="<!-- LINK TERMOS -->">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Smooth scroll, FAQ -->
+  <script>
+    // ano atual
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // smooth scroll para âncoras internas
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          window.scrollTo({top: target.offsetTop - 10, behavior:'smooth'});
+        }
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const a = btn.parentElement.querySelector('.faq-a');
+        const isOpen = a.style.display === 'block';
+        document.querySelectorAll('.faq-a').forEach(x => x.style.display = 'none');
+        document.querySelectorAll('.faq-q').forEach(x => x.setAttribute('aria-expanded','false'));
+        if(!isOpen){
+          a.style.display = 'block';
+          btn.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
